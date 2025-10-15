@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funções em JavaScript</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora e Manipulação de Dados</h1>
+    <section>
+      <h2>Operações Básicas</h2>
+      <input type="number" id="num1" placeholder="Número 1">
+      <input type="number" id="num2" placeholder="Número 2">
+      <div class="buttons">
+        <button onclick="mostrarResultado(somar)">Somar</button>
+        <button onclick="mostrarResultado(subtrair)">Subtrair</button>
+        <button onclick="mostrarResultado(multiplicar)">Multiplicar</button>
+        <button onclick="mostrarResultado(dividir)">Dividir</button>
+      </div>
+      <p id="resultado"></p>
+    </section>
+    <section>
+      <h2>Manipulação de Array</h2>
+      <input type="text" id="arrayInput" placeholder="Ex: 1,2,3,4,5">
+      <div class="buttons">
+        <button id="btnPares">Filtrar Pares</button>
+        <button id="btnMedia">Calcular Média</button>
+      </div>
+      <p id="resultadoArray"></p>
+    </section>
+  </div>
+  <footer>
+    <span>Felipe Janz | BSI | 2025</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
